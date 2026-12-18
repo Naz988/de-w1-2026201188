@@ -30,3 +30,7 @@
 ## Məsləhətlərdən öyrəndiklərim
 - `Select-String` (grep əvəzi) ilə faylı açmadan vergüllü store dəyərlərinin dırnaqda olduğunu gördüm.
 - DuckDB `DESCRIBE` ilə sütun tiplərinin avtomatik təxmin olunduğunu gördüm (amount tipi: VARCHAR, çünki vergüllü sətirlər (12,5) onu ədədə çevirməyə imkan vermir; id BIGINT, sold_at DATE).
+
+**(c) əlavə:** 2441 sətir 807 772-nin 0,30%-dir (2441 / 807 772). Bu sətirləri atsaydım, hər qrupun cəmi təxminən 0,3% az çıxardı və nəticə düzgün olmazdı.
+
+*Qeyd: ekran 1-dəki 33,3 MB ikilik (1 MB = 1 048 576 bayt), hesabatdakı 34.9 MB onluq (1 MB = 1 000 000 bayt) ölçüdür; fayl eynidir.*
